@@ -1,3 +1,5 @@
+
+
 # 基于Django的图书管理系统
 
 ## 1.主体功能
@@ -54,3 +56,5 @@
 ### 3.3 项目源码链接
 
 https://github.com/hyyc554/mydjango
+
+运行方式：在 `manage.py` 所在目录执行 `python manage.py runserver`。
